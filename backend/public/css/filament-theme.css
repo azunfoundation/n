@@ -1,0 +1,48 @@
+/* Custom Filament V2 Branding for ePaper Live */
+
+/* Sidebar Header */
+.filament-sidebar-header .filament-brand {
+    color: #EF4444 !important; /* Red-500 */
+    font-weight: 800 !important;
+    font-size: 1.25rem !important;
+}
+
+/* Primary Color Overrides (Red-600) */
+:root {
+    --primary-color: 220 38 38; /* Red-600 RGB */
+}
+
+/* Sidebar Active Items */
+.filament-sidebar-item-active a {
+    background-color: rgba(220, 38, 38, 0.1) !important;
+    color: #DC2626 !important;
+}
+
+.filament-sidebar-item-active a:hover {
+    background-color: rgba(220, 38, 38, 0.15) !important;
+}
+
+/* Icons in Sidebar */
+.filament-sidebar-item-active a svg {
+    color: #DC2626 !important;
+}
+
+/* Buttons */
+.filament-button-primary {
+    background-color: #DC2626 !important;
+    border-color: #DC2626 !important;
+}
+
+.filament-button-primary:hover {
+    background-color: #B91C1C !important;
+    border-color: #B91C1C !important;
+}
+
+/* Links */
+a.text-primary-600, a.text-primary-500 {
+    color: #DC2626 !important;
+}
+
+a.text-primary-600:hover, a.text-primary-500:hover {
+    color: #B91C1C !important;
+}

@@ -1,0 +1,14 @@
+# IDEs
+.idea
+.vscode
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+
+# Brain/Artifacts
+brain/
+*.md
+!README.md
